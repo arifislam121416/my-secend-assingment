@@ -1,3 +1,6 @@
 *{
     background-color: aqua;
 }
+.navber{
+    display: flex;
+}
